@@ -1,0 +1,19 @@
+{
+	"info": {
+		"_postman_id": "75e19e35-4dfa-488e-944a-3ff4d8a87f8f",
+		"name": "Pipeline",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50149576",
+		"_collection_link": "https://rutujabodakhe106-2967357.postman.co/workspace/Rutuja-Bodakhe's-Workspace~83f7e95d-a055-4638-85e7-5fe5005ca293/collection/50149576-75e19e35-4dfa-488e-944a-3ff4d8a87f8f?action=share&source=collection_link&creator=50149576"
+	},
+	"item": [
+		{
+			"name": "Status",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
